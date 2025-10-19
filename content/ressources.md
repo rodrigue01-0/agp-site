@@ -1,0 +1,3 @@
+- **Fiches pratiques** : allaitement, RGO, sommeil, diversification, prévention des accidents domestiques.
+- **Recommandations** : synthèses HAS, OMS.
+- **Partenaires** : PMI, établissements de santé, associations locales, collectivités.

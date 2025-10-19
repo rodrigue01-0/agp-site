@@ -1,0 +1,64 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+publish_mode: simple
+
+site_url: "/"
+locale: "fr"
+
+collections:
+  - name: "sections"
+    label: "Sections du site"
+    files:
+      - file: "content/mission.md"
+        label: "Mission"
+        name: "mission"
+        fields:
+          - {label: "Titre", name: "title", widget: "string", default: "Notre mission"}
+          - {label: "Contenu", name: "body", widget: "markdown"}
+
+      - file: "content/valeurs.md"
+        label: "Valeurs"
+        name: "valeurs"
+        fields:
+          - {label: "Contenu", name: "body", widget: "markdown", default: "### Valeurs\n- **Éthique** — Bienveillance, confidentialité, respect des cultures.\n- **Excellence** — Pratiques fondées sur les preuves.\n- **Proximité** — Ancrage territorial.\n- **Partenariats** — Réseau d’acteurs."}
+
+      - file: "content/actions.md"
+        label: "Actions"
+        name: "actions"
+        fields:
+          - {label: "Contenu (markdown)", name: "body", widget: "markdown", default: "### Ateliers parents-bébés\nSommeil, allaitement, diversification.\n\n### Formations professionnelles\nGroupes d’analyse de pratiques.\n\n### Plaidoyer & partenariats\nInstances locales, santé publique."}
+
+      - file: "content/equipe.md"
+        label: "Équipe"
+        name: "equipe"
+        fields:
+          - {label: "Contenu (markdown)", name: "body", widget: "markdown", default: "- **Prénom NOM** — Présidente — Secteurs : Basse‑Terre, Capesterre.\n- **Prénom NOM** — Secrétaire — Projets : groupes parents.\n- **Prénom NOM** — Trésorière — Partenariats."}
+
+      - file: "content/adherer.md"
+        label: "Adhérer"
+        name: "adherer"
+        fields:
+          - {label: "Contenu (markdown)", name: "body", widget: "markdown", default: "Rejoindre l’association, c’est soutenir nos actions et bénéficier d’avantages : accès aux formations, ressources professionnelles, réseau local.\n\n**Cotisation 2025 (exemple)**\n- Professionnelle en exercice : 35 €\n- Étudiante / Retraitée : 15 €\n- Mécénat d’entreprise : à partir de 200 €\n\n👉 Pour le paiement en ligne, créez une campagne **HelloAsso** et remplacez le lien dans la section Adhésion."}
+
+      - file: "content/ressources.md"
+        label: "Ressources"
+        name: "ressources"
+        fields:
+          - {label: "Contenu (markdown)", name: "body", widget: "markdown", default: "- **Fiches pratiques** : allaitement, RGO, sommeil, diversification, prévention.\n- **Recommandations** : HAS, OMS.\n- **Partenaires** : PMI, établissements de santé, associations locales, collectivités."}
+
+      - file: "content/coordonnees.md"
+        label: "Coordonnées"
+        name: "coordonnees"
+        fields:
+          - {label: "Contenu (markdown)", name: "body", widget: "markdown", default: "### Coordonnées\n- Email : contact@exemple-agp.org\n- Adresse (ex.) : Pointe‑à‑Pitre, Guadeloupe\n\nSuivez‑nous : [Facebook](#) · [Instagram](#) · [LinkedIn](#)"}
+
+      - file: "content/rgpd.md"
+        label: "Mentions & RGPD"
+        name: "rgpd"
+        fields:
+          - {label: "Contenu (markdown)", name: "body", widget: "markdown", default: "**Responsable de traitement** : Association Guadeloupéenne des Puéricultrices.\n\n**Finalités** : gestion des adhésions et contacts.\n\n**Base légale** : intérêt légitime / consentement.\n\n**Durée de conservation** : 3 ans après le dernier contact.\n\n**Droits** : accès, rectification, effacement, opposition.\n\n**Contact DPD** : rgpd@exemple-agp.org."}

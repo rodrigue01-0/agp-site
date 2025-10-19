@@ -1,0 +1,3 @@
+- **Prénom NOM** — Présidente — Puéricultrice DE. *Secteurs : Basse‑Terre, Capesterre‑Belle‑Eau.*
+- **Prénom NOM** — Secrétaire. *Projets : groupes parents, prévention RGO, sommeil.*
+- **Prénom NOM** — Trésorière. *Gestion adhésions et partenariats.*

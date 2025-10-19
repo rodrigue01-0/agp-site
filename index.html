@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Association Guadeloupéenne des Puéricultrices (AGP)</title>
+  <meta name="description" content="L’Association Guadeloupéenne des Puéricultrices (AGP) — information, prévention, formation et soutien aux familles et professionnels en Guadeloupe." />
+  <meta name="theme-color" content="#0ea5e9" />
+  <meta property="og:title" content="Association Guadeloupéenne des Puéricultrices" />
+  <meta property="og:description" content="Prévenir, accompagner, former — pour la santé de l’enfant et le soutien à la parentalité en Guadeloupe." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230ea5e9'/%3E%3Cpath d='M50 22c8 0 14 6 14 14s-6 14-14 14-14-6-14-14 6-14 14-14zm0 34c14 0 26 10 28 24 0 2-1 4-4 4H26c-3 0-4-2-4-4 2-14 14-24 28-24z' fill='white'/%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Optional privacy-friendly analytics (uncomment and set your domain) -->
+  <!-- <script defer data-domain="agp-guadeloupe.org" src="https://plausible.io/js/script.js"></script> -->
+  <style>
+    html{scroll-behavior:smooth}
+    .skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip-link:focus{left:0;top:0;width:auto;height:auto;z-index:50;background:#fff;padding:.5rem 1rem;border-radius:.5rem}
+  </style>
+</head>
+<body class="antialiased text-slate-800">
+  <a href="#contenu" class="skip-link">Aller au contenu</a>
+  <div class="bg-sky-600 text-white text-center text-sm py-2">AGP — Prévenir, accompagner et former en Guadeloupe.</div>
+
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center gap-2">
+          <svg aria-hidden="true" width="32" height="32" viewBox="0 0 100 100" class="text-sky-600"><circle cx="50" cy="50" r="48" fill="currentColor"/></svg>
+          <span class="font-semibold">AGP Guadeloupe</span>
+        </div>
+        <nav aria-label="Navigation principale" class="hidden md:block">
+          <ul class="flex gap-6">
+            <li><a class="hover:text-sky-700" href="#mission">Mission</a></li>
+            <li><a class="hover:text-sky-700" href="#actions">Actions</a></li>
+            <li><a class="hover:text-sky-700" href="#equipes">Équipe</a></li>
+            <li><a class="hover:text-sky-700" href="#adherer">Adhérer</a></li>
+            <li><a class="hover:text-sky-700" href="#ressources">Ressources</a></li>
+            <li><a class="hover:text-sky-700" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="#adherer" class="hidden md:inline-block bg-sky-600 text-white px-4 py-2 rounded-xl hover:bg-sky-700">Adhérer</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="relative bg-gradient-to-br from-sky-50 to-emerald-50">
+    <div class="max-w-6xl mx-auto px-4 py-16 md:py-24">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">Association Guadeloupéenne des Puéricultrices</h1>
+          <p class="mt-4 text-lg text-slate-700">Promouvoir la santé de l’enfant, soutenir la parentalité et valoriser la profession de puéricultrice en Guadeloupe.</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#adherer" class="bg-sky-600 text-white px-5 py-3 rounded-xl hover:bg-sky-700">Rejoindre l’association</a>
+            <a href="#actions" class="px-5 py-3 rounded-xl border hover:bg-white">Nos actions</a>
+          </div>
+        </div>
+        <div class="md:justify-self-end">
+          <div class="rounded-2xl border p-6 bg-white shadow-sm">
+            <h2 class="font-semibold text-slate-700">Chiffres clés</h2>
+            <dl class="mt-4 grid grid-cols-2 gap-6" id="kpis">
+              <div><dt class="text-sm text-slate-500">Bénéficiaires/an</dt><dd class="text-3xl font-bold">1 200+</dd></div>
+              <div><dt class="text-sm text-slate-500">Ateliers</dt><dd class="text-3xl font-bold">35</dd></div>
+              <div><dt class="text-sm text-slate-500">Bénévoles</dt><dd class="text-3xl font-bold">28</dd></div>
+              <div><dt class="text-sm text-slate-500">Partenaires</dt><dd class="text-3xl font-bold">12</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="contenu">
+    <section id="mission" class="py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-10">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-bold">Notre mission</h2>
+            <div id="mission-md" class="prose prose-slate max-w-none mt-4"></div>
+          </div>
+          <div class="rounded-2xl border p-6 bg-white shadow-sm" id="valeurs-md"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="actions" class="py-16 bg-slate-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-bold">Nos actions</h2>
+        <div id="actions-md" class="mt-6 grid md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <section id="equipes" class="py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-bold">L’équipe</h2>
+        <div id="equipe-md" class="mt-6 grid sm:grid-cols-2 md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <section id="adherer" class="py-16 bg-slate-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-bold">Adhérer à l’AGP</h2>
+        <div class="mt-6 grid md:grid-cols-2 gap-8">
+          <div id="adherer-md" class="prose prose-slate max-w-none"></div>
+          <form class="bg-white border rounded-2xl p-6 shadow-sm" aria-labelledby="form-adhesion" action="https://formspree.io/f/XXXXXXXX" method="POST">
+            <h3 id="form-adhesion" class="font-semibold">Demande d’adhésion</h3>
+            <div class="mt-4 grid gap-4">
+              <label class="text-sm">Nom, prénom
+                <input required class="mt-1 w-full border rounded-lg px-3 py-2" type="text" name="nom" />
+              </label>
+              <label class="text-sm">Email professionnel
+                <input required class="mt-1 w-full border rounded-lg px-3 py-2" type="email" name="email" />
+              </label>
+              <label class="text-sm">Statut
+                <select class="mt-1 w-full border rounded-lg px-3 py-2" name="statut">
+                  <option>Puéricultrice DE</option>
+                  <option>Étudiante</option>
+                  <option>Autre professionnel·le</option>
+                </select>
+              </label>
+              <label class="flex items-start gap-2 text-sm">
+                <input type="checkbox" required class="mt-1" name="rgpd_consent">
+                <span>J’accepte que l’AGP traite ces données pour gérer mon adhésion (RGPD). <a class="underline" href="#rgpd">En savoir plus</a>.</span>
+              </label>
+              <button type="submit" class="bg-emerald-600 text-white px-4 py-2 rounded-xl hover:bg-emerald-700">Envoyer</button>
+              <p class="text-xs text-slate-600">*Remplacez l’URL Formspree par la vôtre.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="ressources" class="py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-bold">Ressources</h2>
+        <div id="ressources-md" class="mt-6 grid md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-16 bg-slate-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-bold">Nous contacter</h2>
+        <div class="mt-6 grid md:grid-cols-2 gap-8">
+          <form class="bg-white border rounded-2xl p-6 shadow-sm" aria-labelledby="form-contact" action="https://formspree.io/f/YYYYYYYY" method="POST">
+            <h3 id="form-contact" class="font-semibold">Message</h3>
+            <div class="mt-4 grid gap-4">
+              <label class="text-sm">Nom
+                <input required class="mt-1 w-full border rounded-lg px-3 py-2" type="text" name="nomc" />
+              </label>
+              <label class="text-sm">Email
+                <input required class="mt-1 w-full border rounded-lg px-3 py-2" type="email" name="emailc" />
+              </label>
+              <label class="text-sm">Votre message
+                <textarea required class="mt-1 w-full border rounded-lg px-3 py-2" name="message" rows="5"></textarea>
+              </label>
+              <button type="submit" class="bg-sky-600 text-white px-4 py-2 rounded-xl hover:bg-sky-700">Envoyer</button>
+              <p class="text-xs text-slate-600">*Remplacez l’URL Formspree par la vôtre.</p>
+            </div>
+          </form>
+          <div class="space-y-4">
+            <div class="p-6 border rounded-2xl bg-white" id="coordonnees-md"></div>
+            <div class="p-6 border rounded-2xl bg-white">
+              <h3 class="font-semibold">Implantation</h3>
+              <p class="text-sm">Interventions sur l’ensemble de l’archipel (Grande‑Terre, Basse‑Terre, Marie‑Galante, Les Saintes, La Désirade).</p>
+              <div class="mt-3 h-56 w-full rounded-xl bg-slate-100 flex items-center justify-center text-slate-500">Carte interactive (à intégrer)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rgpd" class="py-12">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-xl font-semibold">Mentions légales & RGPD</h2>
+        <div id="rgpd-md" class="mt-2 text-sm text-slate-700"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t bg-white">
+    <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-4 gap-6 text-sm">
+      <div>
+        <div class="font-semibold">AGP Guadeloupe</div>
+        <p class="mt-2 text-slate-600">Prévenir — Accompagner — Former</p>
+      </div>
+      <div>
+        <div class="font-semibold">Liens</div>
+        <ul class="mt-2 space-y-1">
+          <li><a class="underline" href="#mission">Mission</a></li>
+          <li><a class="underline" href="#actions">Actions</a></li>
+          <li><a class="underline" href="#adherer">Adhérer</a></li>
+          <li><a class="underline" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold">Newsletter</div>
+        <form class="mt-2 flex gap-2" aria-label="Inscription newsletter" action="https://formspree.io/f/ZZZZZZZZ" method="POST">
+          <input class="flex-1 border rounded-lg px-3 py-2" type="email" name="email_newsletter" placeholder="Votre email" />
+          <button class="border rounded-lg px-3 py-2 hover:bg-slate-50" type="submit">OK</button>
+        </form>
+        <p class="text-xs text-slate-500 mt-1">En vous inscrivant, vous acceptez notre <a class="underline" href="#rgpd">politique de confidentialité</a>.</p>
+      </div>
+      <div class="text-slate-500">© <span id="year"></span> AGP — Tous droits réservés.</div>
+    </div>
+  </footer>
+
+  <div id="cookie-banner" class="fixed inset-x-0 bottom-0 mx-auto max-w-3xl m-4 p-4 bg-white border rounded-xl shadow-lg hidden" role="dialog" aria-live="polite">
+    <div class="flex items-start gap-3">
+      <div class="flex-1 text-sm">Nous utilisons des cookies de mesure d’audience anonymisés et des services tiers minimalistes. <a class="underline" href="#rgpd">En savoir plus</a>.</div>
+      <div class="flex gap-2">
+        <button id="cookie-accept" class="bg-sky-600 text-white px-3 py-2 rounded-lg">Accepter</button>
+        <button id="cookie-decline" class="border px-3 py-2 rounded-lg">Refuser</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Markdown rendering & dynamic section loader -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const banner = document.getElementById('cookie-banner');
+    const consent = localStorage.getItem('agp_cookie_consent');
+    if(!consent) banner.classList.remove('hidden');
+    document.getElementById('cookie-accept').onclick = () => { localStorage.setItem('agp_cookie_consent','yes'); banner.classList.add('hidden'); };
+    document.getElementById('cookie-decline').onclick = () => { localStorage.setItem('agp_cookie_consent','no'); banner.classList.add('hidden'); };
+
+    async function injectMarkdown(selector, url, wrapper="div") {
+      try {
+        const el = document.querySelector(selector);
+        const res = await fetch(url);
+        const txt = await res.text();
+        if(selector==="#actions-md"||selector==="#equipe-md"||selector==="#ressources-md"){
+          el.innerHTML = marked.parse(txt);
+        } else {
+          const node = document.createElement(wrapper);
+          node.className = "prose prose-slate max-w-none";
+          node.innerHTML = marked.parse(txt);
+          el.replaceWith(node);
+        }
+      } catch (e) {
+        console.error("Erreur Markdown", url, e);
+      }
+    }
+
+    injectMarkdown("#mission-md", "content/mission.md");
+    injectMarkdown("#valeurs-md", "content/valeurs.md");
+    injectMarkdown("#actions-md", "content/actions.md");
+    injectMarkdown("#equipe-md", "content/equipe.md");
+    injectMarkdown("#adherer-md", "content/adherer.md");
+    injectMarkdown("#ressources-md", "content/ressources.md");
+    injectMarkdown("#coordonnees-md", "content/coordonnees.md");
+    injectMarkdown("#rgpd-md", "content/rgpd.md");
+  </script>
+</body>
+</html>
